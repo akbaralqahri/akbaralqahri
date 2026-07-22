@@ -1,0 +1,27 @@
+<svg width="570" height="220" viewBox="0 0 570 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Data Analyst Internship Portfolio</title>
+  <desc id="desc">Four production dashboards and a 120-task delivery record.</desc>
+  <defs><linearGradient id="a" x1="0" y1="0" x2="570" y2="0"><stop stop-color="#F6C453"/><stop offset="1" stop-color="#5EEAD4"/></linearGradient><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#FFF7ED" stroke-opacity="0.024"/></pattern><filter id="s" x="-20%" y="-30%" width="140%" height="180%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#0A0301" flood-opacity="0.54"/></filter></defs>
+  <rect width="570" height="220" rx="14" fill="#120B0A"/>
+  <rect width="570" height="220" rx="14" fill="url(#g)"/>
+  <rect x="1" y="1" width="568" height="218" rx="13" stroke="#3A2620" stroke-width="2"/>
+  <rect x="0" y="0" width="570" height="4" rx="2" fill="url(#a)"/>
+  <g fill="#211411" stroke="#4A3029"><circle cx="468" cy="1" r="7"/><circle cx="506" cy="1" r="7"/><circle cx="544" cy="1" r="7"/></g>
+  <g filter="url(#s)" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="26" y="32" fill="#7F6B63" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.5">MODULE 02 / BUSINESS INTELLIGENCE</text>
+    <text x="26" y="70" fill="#FFF7ED" font-size="19" font-weight="760">DATA ANALYST INTERNSHIP</text>
+    <text x="26" y="95" fill="#FFF7ED" font-size="19" font-weight="760">PORTFOLIO</text>
+    <text x="26" y="125" fill="#F6C453" font-size="14" font-weight="700">4 production dashboards · 120 tasks</text>
+    <text x="26" y="151" fill="#B9A59B" font-size="12" font-weight="600">MySQL · Star Schema · Power BI</text>
+    <path d="M26 169H360" stroke="#33221E"/>
+    <text x="26" y="195" fill="#D9CBC3" font-size="11" font-weight="750" letter-spacing="1.1">VIEW REPOSITORY ↗</text>
+  </g>
+  <g transform="translate(418 56)" opacity="0.78">
+    <rect x="0" y="0" width="112" height="112" rx="9" fill="#1A100F" stroke="#5B4037" stroke-width="2"/>
+    <path d="M18 88H96M18 20V88" stroke="#6C4B40" stroke-width="2"/>
+    <rect x="29" y="62" width="12" height="26" rx="2" fill="#3D2822"/>
+    <rect x="50" y="44" width="12" height="44" rx="2" fill="#5A3A31"/>
+    <rect x="71" y="26" width="12" height="62" rx="2" fill="#5EEAD4"/>
+    <path d="M26 51L48 39L61 42L82 19" stroke="#F6C453" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

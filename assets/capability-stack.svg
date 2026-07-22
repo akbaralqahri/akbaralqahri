@@ -1,0 +1,43 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Capability stack</title>
+  <desc id="desc">Analysis, modeling, and engineering capabilities arranged as three modular technical layers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse"><stop stop-color="#120B0A"/><stop offset="1" stop-color="#1C1110"/></linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#FFF7ED" stroke-opacity="0.022"/></pattern>
+    <filter id="shadow" x="-10%" y="-60%" width="120%" height="240%"><feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#0A0301" flood-opacity="0.56"/></filter>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="17" stroke="#3A2620" stroke-width="2"/>
+  <text x="30" y="33" fill="#7F6B63" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2">CAPABILITY STACK / INTERLOCKING LAYERS</text>
+
+  <g filter="url(#shadow)" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <g>
+      <rect x="42" y="58" width="1116" height="66" rx="9" fill="#1A100F" stroke="#3A2924" stroke-width="1.5"/>
+      <rect x="42" y="58" width="5" height="66" rx="2.5" fill="#F6C453"/>
+      <g fill="#211411" stroke="#4A3029"><circle cx="82" cy="58" r="7"/><circle cx="230" cy="58" r="7"/><circle cx="378" cy="58" r="7"/><circle cx="526" cy="58" r="7"/><circle cx="674" cy="58" r="7"/><circle cx="822" cy="58" r="7"/><circle cx="970" cy="58" r="7"/><circle cx="1118" cy="58" r="7"/></g>
+      <text x="72" y="85" fill="#7F6B63" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.4">LAYER 03</text>
+      <text x="72" y="108" fill="#F6C453" font-size="17" font-weight="750" letter-spacing="0.5">ANALYSIS &amp; DECISION</text>
+      <path d="M328 76V109" stroke="#3A2924" stroke-width="1.5"/>
+      <text x="362" y="99" fill="#B9A59B" font-size="15" font-weight="600">SQL · Power BI · Excel · Tableau · Business Intelligence</text>
+    </g>
+    <g>
+      <rect x="70" y="145" width="1060" height="66" rx="9" fill="#1B100F" stroke="#FF7A59" stroke-opacity="0.36" stroke-width="1.5"/>
+      <rect x="70" y="145" width="5" height="66" rx="2.5" fill="#FF7A59"/>
+      <g fill="#221411" stroke="#4D302A"><circle cx="110" cy="145" r="7"/><circle cx="252" cy="145" r="7"/><circle cx="394" cy="145" r="7"/><circle cx="536" cy="145" r="7"/><circle cx="678" cy="145" r="7"/><circle cx="820" cy="145" r="7"/><circle cx="962" cy="145" r="7"/><circle cx="1104" cy="145" r="7"/></g>
+      <text x="100" y="172" fill="#7F6B63" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.4">LAYER 02</text>
+      <text x="100" y="195" fill="#FF7A59" font-size="17" font-weight="750" letter-spacing="0.5">MODELING &amp; VALIDATION</text>
+      <path d="M356 163V196" stroke="#3A2924" stroke-width="1.5"/>
+      <text x="390" y="186" fill="#B9A59B" font-size="15" font-weight="600">Python · Pandas · Scikit-learn · XGBoost · Time Series</text>
+    </g>
+    <g>
+      <rect x="98" y="232" width="1004" height="66" rx="9" fill="#1A100F" stroke="#5EEAD4" stroke-opacity="0.30" stroke-width="1.5"/>
+      <rect x="98" y="232" width="5" height="66" rx="2.5" fill="#5EEAD4"/>
+      <g fill="#211411" stroke="#3C403A"><circle cx="138" cy="232" r="7"/><circle cx="272" cy="232" r="7"/><circle cx="406" cy="232" r="7"/><circle cx="540" cy="232" r="7"/><circle cx="674" cy="232" r="7"/><circle cx="808" cy="232" r="7"/><circle cx="942" cy="232" r="7"/><circle cx="1076" cy="232" r="7"/></g>
+      <text x="128" y="259" fill="#7F6B63" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.4">LAYER 01</text>
+      <text x="128" y="282" fill="#5EEAD4" font-size="17" font-weight="750" letter-spacing="0.5">DATA ENGINEERING</text>
+      <path d="M356 250V283" stroke="#3A2924" stroke-width="1.5"/>
+      <text x="390" y="273" fill="#B9A59B" font-size="15" font-weight="600">MySQL · ETL · FastAPI · Google Cloud · API Automation</text>
+    </g>
+  </g>
+</svg>

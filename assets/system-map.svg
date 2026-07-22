@@ -1,0 +1,51 @@
+<svg width="1200" height="250" viewBox="0 0 1200 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Modular data system topology</title>
+  <desc id="desc">Three connected modules: data foundation, intelligence core, and decision interface.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="250" gradientUnits="userSpaceOnUse"><stop stop-color="#120B0A"/><stop offset="1" stop-color="#1C1110"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#FFF7ED" stroke-opacity="0.024"/></pattern>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="190%"><feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#0A0301" flood-opacity="0.54"/></filter>
+  </defs>
+  <rect width="1200" height="250" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="250" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="248" rx="17" stroke="#3A2620" stroke-width="2"/>
+  <text x="30" y="33" fill="#7F6B63" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2">SYSTEM TOPOLOGY / CONNECTED MODULES</text>
+
+  <g stroke-width="2" stroke-opacity="0.72">
+    <path d="M384 135H415" stroke="#FF7A59"/><path d="M408 128L415 135L408 142" stroke="#FF7A59"/>
+    <path d="M785 135H816" stroke="#F6C453"/><path d="M809 128L816 135L809 142" stroke="#F6C453"/>
+  </g>
+
+  <g filter="url(#shadow)" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <g>
+      <rect x="30" y="60" width="354" height="150" rx="10" fill="#1A100F" stroke="#3A2924" stroke-width="1.5"/>
+      <rect x="30" y="60" width="354" height="4" rx="2" fill="#5EEAD4"/>
+      <g fill="#211411" stroke="#3F312C"><circle cx="66" cy="60" r="7"/><circle cx="150" cy="60" r="7"/><circle cx="234" cy="60" r="7"/><circle cx="318" cy="60" r="7"/></g>
+      <text x="56" y="94" fill="#5EEAD4" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.5">MODULE 01</text>
+      <text x="56" y="124" fill="#FFF7ED" font-size="20" font-weight="750">DATA FOUNDATION</text>
+      <text x="56" y="151" fill="#B9A59B" font-size="13" font-weight="550">Extract · Clean · Join · Govern</text>
+      <path d="M56 170H352" stroke="#33221E"/>
+      <text x="56" y="192" fill="#7F6B63" font-size="11" font-weight="650">MYSQL / ETL / DATA QUALITY / APIs</text>
+    </g>
+    <g>
+      <rect x="415" y="60" width="370" height="150" rx="10" fill="#1A100F" stroke="#FF7A59" stroke-opacity="0.42" stroke-width="1.5"/>
+      <rect x="415" y="60" width="370" height="4" rx="2" fill="#FF7A59"/>
+      <g fill="#211411" stroke="#4A3029"><circle cx="452" cy="60" r="7"/><circle cx="542" cy="60" r="7"/><circle cx="632" cy="60" r="7"/><circle cx="722" cy="60" r="7"/></g>
+      <text x="442" y="94" fill="#FF7A59" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.5">MODULE 02</text>
+      <text x="442" y="124" fill="#FFF7ED" font-size="20" font-weight="750">INTELLIGENCE CORE</text>
+      <text x="442" y="151" fill="#B9A59B" font-size="13" font-weight="550">Analyze · Forecast · Classify · Verify</text>
+      <path d="M442 170H758" stroke="#33221E"/>
+      <text x="442" y="192" fill="#7F6B63" font-size="11" font-weight="650">PYTHON / STATISTICS / ML / VALIDATION</text>
+    </g>
+    <g>
+      <rect x="816" y="60" width="354" height="150" rx="10" fill="#1A100F" stroke="#3A2924" stroke-width="1.5"/>
+      <rect x="816" y="60" width="354" height="4" rx="2" fill="#F6C453"/>
+      <g fill="#211411" stroke="#4A3029"><circle cx="852" cy="60" r="7"/><circle cx="936" cy="60" r="7"/><circle cx="1020" cy="60" r="7"/><circle cx="1104" cy="60" r="7"/></g>
+      <text x="842" y="94" fill="#F6C453" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.5">MODULE 03</text>
+      <text x="842" y="124" fill="#FFF7ED" font-size="20" font-weight="750">DECISION INTERFACE</text>
+      <text x="842" y="151" fill="#B9A59B" font-size="13" font-weight="550">Visualize · Deliver · Monitor · Act</text>
+      <path d="M842 170H1138" stroke="#33221E"/>
+      <text x="842" y="192" fill="#7F6B63" font-size="11" font-weight="650">POWER BI / DASHBOARDS / APPS / REPORTS</text>
+    </g>
+  </g>
+</svg>

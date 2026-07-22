@@ -1,0 +1,53 @@
+<svg width="1200" height="250" viewBox="0 0 1200 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Verified professional impact</title>
+  <desc id="desc">Eight dashboards, forty percent faster reporting, more than ten thousand automated records, and Best Paper at ICoDSA 2025.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="250" gradientUnits="userSpaceOnUse"><stop stop-color="#120B0A"/><stop offset="1" stop-color="#1C1110"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="190%"><feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#0A0301" flood-opacity="0.56"/></filter>
+  </defs>
+  <rect width="1200" height="250" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="248" rx="17" stroke="#3A2620" stroke-width="2"/>
+  <text x="30" y="33" fill="#7F6B63" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2">METRICS PANEL / PRODUCTION OUTCOMES</text>
+
+  <g filter="url(#shadow)" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <g>
+      <rect x="30" y="58" width="267" height="160" rx="10" fill="#1A100F" stroke="#3A2924" stroke-width="1.5"/>
+      <rect x="30" y="58" width="4" height="160" rx="2" fill="#F6C453"/>
+      <g fill="#211411" stroke="#4A3029"><circle cx="68" cy="58" r="7"/><circle cx="142" cy="58" r="7"/><circle cx="216" cy="58" r="7"/></g>
+      <text x="56" y="94" fill="#7F6B63" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.4">OUTPUT_01</text>
+      <text x="56" y="145" fill="#F6C453" font-size="44" font-weight="800">8</text>
+      <text x="112" y="142" fill="#FFF7ED" font-size="16" font-weight="750">STRATEGIC</text>
+      <text x="112" y="161" fill="#FFF7ED" font-size="16" font-weight="750">DASHBOARDS</text>
+      <text x="56" y="194" fill="#B9A59B" font-size="11" font-weight="600">BANK INDONESIA · C-LEVEL INPUT</text>
+    </g>
+    <g>
+      <rect x="321" y="58" width="267" height="160" rx="10" fill="#1A100F" stroke="#3A2924" stroke-width="1.5"/>
+      <rect x="321" y="58" width="4" height="160" rx="2" fill="#FF7A59"/>
+      <g fill="#211411" stroke="#4A3029"><circle cx="359" cy="58" r="7"/><circle cx="433" cy="58" r="7"/><circle cx="507" cy="58" r="7"/></g>
+      <text x="347" y="94" fill="#7F6B63" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.4">EFFICIENCY_02</text>
+      <text x="347" y="145" fill="#FF7A59" font-size="44" font-weight="800">40%</text>
+      <text x="448" y="142" fill="#FFF7ED" font-size="16" font-weight="750">FASTER</text>
+      <text x="448" y="161" fill="#FFF7ED" font-size="16" font-weight="750">REPORTING</text>
+      <text x="347" y="194" fill="#B9A59B" font-size="11" font-weight="600">POWER BI AUTOMATION</text>
+    </g>
+    <g>
+      <rect x="612" y="58" width="267" height="160" rx="10" fill="#1A100F" stroke="#3A2924" stroke-width="1.5"/>
+      <rect x="612" y="58" width="4" height="160" rx="2" fill="#5EEAD4"/>
+      <g fill="#211411" stroke="#4A3029"><circle cx="650" cy="58" r="7"/><circle cx="724" cy="58" r="7"/><circle cx="798" cy="58" r="7"/></g>
+      <text x="638" y="94" fill="#7F6B63" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.4">AUTOMATION_03</text>
+      <text x="638" y="145" fill="#5EEAD4" font-size="42" font-weight="800">10K+</text>
+      <text x="754" y="142" fill="#FFF7ED" font-size="16" font-weight="750">RECORDS</text>
+      <text x="754" y="161" fill="#FFF7ED" font-size="16" font-weight="750">PROCESSED</text>
+      <text x="638" y="194" fill="#B9A59B" font-size="11" font-weight="600">GEMINI API · 200+ USERS</text>
+    </g>
+    <g>
+      <rect x="903" y="58" width="267" height="160" rx="10" fill="#1A100F" stroke="#FF7A59" stroke-opacity="0.42" stroke-width="1.5"/>
+      <rect x="903" y="58" width="4" height="160" rx="2" fill="#FF7A59"/>
+      <g fill="#211411" stroke="#4A3029"><circle cx="941" cy="58" r="7"/><circle cx="1015" cy="58" r="7"/><circle cx="1089" cy="58" r="7"/></g>
+      <text x="929" y="94" fill="#7F6B63" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.4">RECOGNITION_04</text>
+      <text x="929" y="137" fill="#FF7A59" font-size="24" font-weight="800">BEST PAPER</text>
+      <text x="929" y="165" fill="#FFF7ED" font-size="18" font-weight="750">ICoDSA 2025</text>
+      <text x="929" y="194" fill="#B9A59B" font-size="11" font-weight="600">SVM / XGBOOST RESEARCH</text>
+    </g>
+  </g>
+</svg>

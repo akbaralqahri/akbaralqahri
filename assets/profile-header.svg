@@ -1,0 +1,118 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Muhammad Ali Akbar Al-Qahri — Data Intelligence</title>
+  <desc id="desc">A premium warm-dark modular profile banner using the Sunset Signal palette.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#120B0A"/>
+      <stop offset="0.58" stop-color="#170D0C"/>
+      <stop offset="1" stop-color="#1C1110"/>
+    </linearGradient>
+    <radialGradient id="coralHalo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(973 198) rotate(146) scale(430 300)">
+      <stop stop-color="#FF7A59" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FF7A59" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mintHalo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1055 220) rotate(-140) scale(300 210)">
+      <stop stop-color="#5EEAD4" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#5EEAD4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="signalLine" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#F6C453"/><stop offset="0.56" stop-color="#FF7A59"/><stop offset="1" stop-color="#5EEAD4"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" stroke="#FFF7ED" stroke-opacity="0.024"/>
+    </pattern>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="220%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#0A0301" flood-opacity="0.62"/>
+    </filter>
+    <filter id="goldGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="24" fill="url(#coralHalo)"/>
+  <rect width="1200" height="420" rx="24" fill="url(#mintHalo)"/>
+  <rect width="1200" height="420" rx="24" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="418" rx="23" stroke="#3B2520" stroke-width="2"/>
+
+  <g fill="#1B1110" stroke="#4A3029" stroke-width="1.5">
+    <circle cx="28" cy="28" r="8"/><circle cx="1172" cy="28" r="8"/>
+    <circle cx="28" cy="392" r="8"/><circle cx="1172" cy="392" r="8"/>
+  </g>
+
+  <text x="62" y="66" fill="#F6C453" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.4">SUNSET SIGNAL / PROFILE ASSEMBLY</text>
+  <path d="M62 82H180" stroke="#F6C453" stroke-width="2"/>
+  <path d="M180 82H210" stroke="#FF7A59" stroke-width="2"/>
+  <path d="M210 82H224" stroke="#5EEAD4" stroke-width="2"/>
+
+  <text x="60" y="151" fill="#FFF7ED" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="48" font-weight="750" letter-spacing="-1.3">Muhammad Ali Akbar</text>
+  <text x="60" y="208" fill="#FFF7ED" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="48" font-weight="750" letter-spacing="-1.1">Al-Qahri</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.1">
+    <text x="62" y="255" fill="#F6C453">ANALYST</text>
+    <text x="135" y="255" fill="#6F4C41">/</text>
+    <text x="153" y="255" fill="#FF7A59">SCIENTIST</text>
+    <text x="242" y="255" fill="#6F4C41">/</text>
+    <text x="260" y="255" fill="#5EEAD4">ENGINEER</text>
+  </g>
+  <text x="62" y="294" fill="#B9A59B" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="500">The full data lifecycle—from raw signal to verified decision.</text>
+  <text x="62" y="323" fill="#7F6B63" font-family="Space Grotesk, Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="500">Modular by design. Measurable by default.</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.15">
+    <circle cx="68" cy="369" r="5" fill="#5EEAD4"/>
+    <text x="84" y="373" fill="#B9A59B">STATUS / OPEN TO OPPORTUNITIES</text>
+    <text x="394" y="373" fill="#6E5B54">BANDUNG · ID</text>
+  </g>
+
+  <!-- Sunset Signal orbital assembly -->
+  <g transform="translate(690 32)">
+    <text x="20" y="27" fill="#7F6B63" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.8">DATA ORBIT / INTERLOCKING SIGNALS</text>
+    <path d="M20 43H460" stroke="#38231F"/>
+
+    <g transform="translate(250 202)" filter="url(#shadow)">
+      <ellipse rx="205" ry="112" transform="rotate(-14)" stroke="#F6C453" stroke-opacity="0.30" stroke-width="2"/>
+      <ellipse rx="177" ry="89" transform="rotate(18)" stroke="#FF7A59" stroke-opacity="0.34" stroke-width="2" stroke-dasharray="110 44"/>
+      <ellipse rx="153" ry="72" transform="rotate(-27)" stroke="#5EEAD4" stroke-opacity="0.28" stroke-width="2" stroke-dasharray="72 52"/>
+      <circle r="73" fill="#090504" stroke="#3D2822" stroke-width="2"/>
+      <circle r="61" fill="#0D0706" stroke="#F6C453" stroke-opacity="0.26"/>
+      <circle r="48" fill="#120B0A" stroke="#FF7A59" stroke-opacity="0.24"/>
+      <circle r="31" fill="#160D0B" stroke="#5EEAD4" stroke-opacity="0.20"/>
+      <text y="-3" fill="#FFF7ED" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="750" text-anchor="middle" letter-spacing="1.6">DATA</text>
+      <text y="16" fill="#B9A59B" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="1.4">CORE</text>
+    </g>
+
+    <g font-family="Inter, Segoe UI, Arial, sans-serif" filter="url(#shadow)">
+      <g>
+        <rect x="22" y="92" width="142" height="48" rx="7" fill="#1A100F" stroke="#F6C453" stroke-opacity="0.64"/>
+        <rect x="22" y="92" width="4" height="48" rx="2" fill="#F6C453"/>
+        <circle cx="52" cy="92" r="6" fill="#211411" stroke="#795E2D"/>
+        <circle cx="134" cy="92" r="6" fill="#211411" stroke="#795E2D"/>
+        <text x="93" y="113" fill="#FFF7ED" font-size="11" font-weight="750" text-anchor="middle" letter-spacing="1">ANALYZE</text>
+        <text x="93" y="128" fill="#9B8277" font-size="8" font-weight="650" text-anchor="middle">INSIGHT · BI</text>
+      </g>
+      <g>
+        <rect x="355" y="84" width="128" height="48" rx="7" fill="#1A100F" stroke="#FF7A59" stroke-opacity="0.62"/>
+        <rect x="479" y="84" width="4" height="48" rx="2" fill="#FF7A59"/>
+        <circle cx="382" cy="84" r="6" fill="#211411" stroke="#874334"/>
+        <circle cx="456" cy="84" r="6" fill="#211411" stroke="#874334"/>
+        <text x="419" y="105" fill="#FFF7ED" font-size="11" font-weight="750" text-anchor="middle" letter-spacing="1">MODEL</text>
+        <text x="419" y="120" fill="#A98579" font-size="8" font-weight="650" text-anchor="middle">PREDICT · VERIFY</text>
+      </g>
+      <g>
+        <rect x="347" y="300" width="136" height="48" rx="7" fill="#1A100F" stroke="#5EEAD4" stroke-opacity="0.55"/>
+        <rect x="347" y="300" width="4" height="48" rx="2" fill="#5EEAD4"/>
+        <circle cx="375" cy="300" r="6" fill="#211411" stroke="#337A70"/>
+        <circle cx="455" cy="300" r="6" fill="#211411" stroke="#337A70"/>
+        <text x="415" y="321" fill="#FFF7ED" font-size="11" font-weight="750" text-anchor="middle" letter-spacing="1">ENGINEER</text>
+        <text x="415" y="336" fill="#91B9B0" font-size="8" font-weight="650" text-anchor="middle">PIPELINE · API</text>
+      </g>
+    </g>
+
+    <circle cx="73" cy="250" r="5" fill="#F6C453" filter="url(#goldGlow)"/>
+    <circle cx="430" cy="206" r="4" fill="#FF7A59"/>
+    <circle cx="285" cy="330" r="4" fill="#5EEAD4"/>
+  </g>
+
+  <rect x="0" y="414" width="1200" height="6" rx="3" fill="url(#signalLine)"/>
+</svg>
