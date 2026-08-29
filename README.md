@@ -1,100 +1,46 @@
-<p align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="Muhammad Ali Akbar Al-Qahri — modular data intelligence systems" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://akbaralqahri.github.io/portofolio/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-F6C453?style=for-the-badge&logo=googlechrome&logoColor=120B0A" /></a>
-  <a href="https://www.linkedin.com/in/akbaralqahri/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-FF7A59?style=for-the-badge&logo=linkedin&logoColor=120B0A" /></a>
-  <a href="mailto:akbaralqahri@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-5EEAD4?style=for-the-badge&logo=gmail&logoColor=120B0A" /></a>
-</p>
+<!-- ═══════════ PIXEL QUEST — SUNSET SIGNAL EDITION ═══════════
+     README profil Muhammad Ali Akbar Al-Qahri.
+     Seluruh visual = SVG pixel-art custom, palet mengikuti tema
+     "Sunset Signal" dari situs portfolio (akbaralqahri.github.io/portofolio).
+     Banner otomatis berganti senja/malam mengikuti tema GitHub. -->
 
-## 01 / Profile module
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pixel/banner-dusk.svg">
+  <img src="assets/pixel/banner-sunset.svg" width="100%" alt="SUNSET SIGNAL — MUHAMMAD ALI AKBAR AL-QAHRI — DATA INTELLIGENCE SAGA — ANALYST · SCIENTIST · ENGINEER">
+</picture>
 
-I design **modular data systems** that connect engineering, modeling, and decision-making. My work starts with raw and imperfect data, then moves through reliable pipelines, analysis, machine learning, and interfaces that people can use with confidence.
+<a href="https://akbaralqahri.github.io/portofolio/"><img src="assets/pixel/menu-newgame.svg" width="100%" alt="▶ NEW GAME — ENTER PORTFOLIO (live site)"></a>
+<a href="https://github.com/akbaralqahri?tab=repositories"><img src="assets/pixel/menu-continue.svg" width="100%" alt="CONTINUE — BROWSE REPOS (48 worlds)"></a>
+<a href="mailto:akbaralqahri@gmail.com"><img src="assets/pixel/menu-options.svg" width="100%" alt="OPTIONS — CONTACT ME (email)"></a>
 
-I currently work as a **Data Analyst at PT Cerebrum Edukanesia Nusantara**. With a Data Science degree from Telkom University, I operate across three connected disciplines: **Data Analysis, Data Science, and Data Engineering**.
+<img src="assets/pixel/hud.svg" width="100%" alt="HUD — HP penuh · ×10K records · XP LV.25 · HOME BASE">
 
-```yaml
-name: Muhammad Ali Akbar Al-Qahri
-role: Data Intelligence — Analyst · Scientist · Engineer
-location: Bandung, Indonesia
-current_system: Data Analyst @ PT Cerebrum Edukanesia Nusantara
-design_principle: Every module must lead to a clearer decision.
-```
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fakbaralqahri&query=%24.public_repos&style=flat-square&label=REPOS&labelColor=1a100e&color=f6c453" alt="Jumlah repositori">&nbsp;<img src="https://img.shields.io/github/followers/akbaralqahri?style=flat-square&label=ALLIES&labelColor=1a100e&color=ff7a59" alt="Followers">&nbsp;<img src="https://img.shields.io/github/stars/akbaralqahri?style=flat-square&label=STARS&labelColor=1a100e&color=5eead4" alt="Total stars">&nbsp;<img src="https://komarev.com/ghpvc/?username=akbaralqahri&style=flat-square&label=CREDITS&color=f6c453" alt="Pengunjung profil">
 
-<p align="center">
-  <img src="./assets/system-map.svg" width="100%" alt="A modular system map connecting data ingestion, modeling, and decision delivery" />
-</p>
+<img src="assets/pixel/avatar-plate.svg" width="100%" alt="Avatar pixel Muhammad Ali Akbar Al-Qahri — CLASS: DATA INTELLIGENCE · LV.25 · GUILD: PT CEREBRUM · BANDUNG">
 
-## 02 / Verified impact
+<img src="assets/pixel/dialog.svg" width="100%" alt="AKBAR: Every module must lead to a clearer decision.">
 
-<p align="center">
-  <img src="./assets/metrics-panel.svg" width="100%" alt="Eight strategic dashboards, forty percent faster reporting, more than ten thousand automated records, and Best Paper at ICoDSA 2025" />
-</p>
+<img src="assets/pixel/quest.svg" width="100%" alt="NOW PLAYING — Main quest: Data Analyst @ PT Cerebrum Edukanesia Nusantara (in progress) · Side quest: research — Best Paper ICoDSA 2025 ✓">
 
-## 03 / Selected systems
+<img src="assets/pixel/skilltree.svg" width="100%" alt="Skill tree — DATA CORE bercabang ke Analyst Path (SQL/MySQL, Power BI, 8 dashboards), Scientist Path (sklearn, forecasting, Best Paper), Engineer Path (pipelines, FastAPI/GCP, 10K+ records)">
 
-<p align="center">
-  <a href="https://github.com/akbaralqahri/PerguruanTinggiIndonesia"><img src="./assets/projects/pddikti.svg" width="49%" alt="Peta Pendidikan Tinggi Indonesia project" /></a>
-  <a href="https://github.com/akbaralqahri/maganghubportofolio"><img src="./assets/projects/internship.svg" width="49%" alt="Data Analyst Internship Portfolio project" /></a>
-</p>
+<img src="assets/pixel/trophy.svg" width="100%" alt="Trophy room — Best Paper ICoDSA 2025, 8 dashboards shipped, 10K+ records automated, reporting +40% speed">
 
-<p align="center">
-  <a href="https://github.com/akbaralqahri/food_security_forecasting"><img src="./assets/projects/food-security.svg" width="49%" alt="Food Security Forecasting project" /></a>
-  <a href="https://github.com/akbaralqahri/Stocks_Classification"><img src="./assets/projects/stock-classification.svg" width="49%" alt="Stock Minimum Price Classification project" /></a>
-</p>
+<a href="https://github.com/akbaralqahri/food_security_forecasting"><img src="assets/pixel/portal-fsf.svg" width="19%" alt="FSF World — food security forecasting"></a><a href="https://github.com/akbaralqahri/PerguruanTinggiIndonesia"><img src="assets/pixel/portal-campus.svg" width="19%" alt="Campus World — peta 5.433 perguruan tinggi"></a><a href="https://github.com/akbaralqahri/SahamIPO"><img src="assets/pixel/portal-ipo.svg" width="19%" alt="IPO World — terminal riset IPO"></a><a href="https://github.com/akbaralqahri/CVATSGenerator"><img src="assets/pixel/portal-cvats.svg" width="19%" alt="CV-ATS World — ATS CV builder"></a><a href="https://github.com/akbaralqahri/portofolio"><img src="assets/pixel/portal-porto.svg" width="19%" alt="★ Portofolio World — README pixel quest ★"></a>
 
-<p align="center">
-  <a href="https://github.com/akbaralqahri/CVATSGenerator"><img src="./assets/projects/cv-builder.svg" width="49%" alt="ATS CV Builder project" /></a>
-  <a href="https://github.com/akbaralqahri/SahamIPO"><img src="./assets/projects/ipo-terminal.svg" width="49%" alt="IPO Terminal project" /></a>
-</p>
+<img src="assets/pixel/savegame.svg" width="100%" alt="SAVE GAME? — pilih slot untuk terhubung">
 
-<p align="center">
-  <sub>LIVE SYSTEMS</sub><br />
-  <a href="https://perguruan-tinggi-indonesia-nu.vercel.app/"><strong>Education Map ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://maganghubportofolio.vercel.app/"><strong>Internship Case Study ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://cvats-generator.vercel.app/"><strong>ATS CV Builder ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://saham-ipo.vercel.app/"><strong>IPO Terminal ↗</strong></a>
-</p>
+<a href="https://www.linkedin.com/in/akbaralqahri/"><img src="assets/pixel/slot-linkedin.svg" width="100%" alt="SLOT 1 · LINKEDIN — CONNECT"></a>
+<a href="mailto:akbaralqahri@gmail.com"><img src="assets/pixel/slot-email.svg" width="100%" alt="SLOT 2 · EMAIL — SEND MESSAGE"></a>
+<a href="https://akbaralqahri.github.io/portofolio/"><img src="assets/pixel/slot-portfolio.svg" width="100%" alt="SLOT 3 · PORTFOLIO LIVE — VISIT WORLD"></a>
+<a href="https://akbaralqahri.github.io/portofolio/Muhammad_Ali_Akbar_Al-Qahri_Resume.pdf"><img src="assets/pixel/slot-resume.svg" width="100%" alt="SLOT 4 · RESUME.PDF — DOWNLOAD"></a>
 
-## 04 / Capability stack
+<img src="assets/pixel/insertcoin.svg" width="100%" alt="INSERT COIN TO COLLABORATE">
 
-<p align="center">
-  <img src="./assets/capability-stack.svg" width="100%" alt="Analysis, modeling, and engineering capabilities arranged as a modular technical stack" />
-</p>
+<sub>SUNSET SIGNAL · Data Intelligence — Data Analyst · Data Scientist · Data Engineer<br>
+Pixel art digenerate custom untuk README ini · © 2026 Muhammad Ali Akbar Al-Qahri</sub>
 
-<details>
-  <summary><strong>Inspect the complete toolchain</strong></summary>
-  <br />
-  <p>
-    <img alt="Python" src="https://img.shields.io/badge/Python-1C1110?style=flat-square&logo=python&logoColor=FF7A59" />
-    <img alt="SQL" src="https://img.shields.io/badge/SQL-1C1110?style=flat-square&logo=postgresql&logoColor=F6C453" />
-    <img alt="MySQL" src="https://img.shields.io/badge/MySQL-1C1110?style=flat-square&logo=mysql&logoColor=5EEAD4" />
-    <img alt="Power BI" src="https://img.shields.io/badge/Power_BI-1C1110?style=flat-square&logo=powerbi&logoColor=F6C453" />
-    <img alt="Pandas" src="https://img.shields.io/badge/Pandas-1C1110?style=flat-square&logo=pandas&logoColor=FF7A59" />
-    <img alt="Scikit-learn" src="https://img.shields.io/badge/Scikit--learn-1C1110?style=flat-square&logo=scikitlearn&logoColor=FF7A59" />
-    <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-1C1110?style=flat-square&logo=fastapi&logoColor=5EEAD4" />
-    <img alt="Google Cloud" src="https://img.shields.io/badge/Google_Cloud-1C1110?style=flat-square&logo=googlecloud&logoColor=5EEAD4" />
-    <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1C1110?style=flat-square&logo=typescript&logoColor=5EEAD4" />
-    <img alt="Git" src="https://img.shields.io/badge/Git-1C1110?style=flat-square&logo=git&logoColor=FF7A59" />
-  </p>
-</details>
-
-## 05 / Establish connection
-
-I'm open to **Data Analyst, Data Scientist, and Data Engineer** opportunities, as well as focused collaborations around analytics, machine learning, and production data systems.
-
-<p align="center">
-  <a href="https://akbaralqahri.github.io/portofolio/"><strong>Portfolio</strong></a>
-  &nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/akbaralqahri/"><strong>LinkedIn</strong></a>
-  &nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="mailto:akbaralqahri@gmail.com"><strong>Email</strong></a>
-</p>
-
-<p align="center">
-  <sub>SUNSET SIGNAL · MODULAR BY DESIGN · BUILT FOR DECISIONS</sub>
-</p>
+</div>
