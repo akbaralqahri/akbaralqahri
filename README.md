@@ -1,46 +1,91 @@
-<div align="center">
-
-<!-- ═══════════ PIXEL QUEST — SUNSET SIGNAL EDITION ═══════════
-     README profil Muhammad Ali Akbar Al-Qahri.
-     Seluruh visual = SVG pixel-art custom, palet mengikuti tema
-     "Sunset Signal" dari situs portfolio (akbaralqahri.github.io/portofolio).
-     Banner otomatis berganti senja/malam mengikuti tema GitHub. -->
-
+<a href="https://akbaralqahri.github.io/portofolio/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pixel/banner-dusk.svg">
-  <img src="assets/pixel/banner-sunset.svg" width="100%" alt="SUNSET SIGNAL — MUHAMMAD ALI AKBAR AL-QAHRI — DATA INTELLIGENCE SAGA — ANALYST · SCIENTIST · ENGINEER">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/senja/banner-malam.webp">
+  <img src="assets/senja/banner-senja.webp" width="100%" alt="Muhammad Ali Akbar Al-Qahri, Data & AI Engineer, Bandung, Indonesia. The name stands over a mountain valley at sunset, or under an aurora in dark mode.">
 </picture>
+</a>
 
-<a href="https://akbaralqahri.github.io/portofolio/"><img src="assets/pixel/menu-newgame.svg" width="100%" alt="▶ NEW GAME — ENTER PORTFOLIO (live site)"></a>
-<a href="https://github.com/akbaralqahri?tab=repositories"><img src="assets/pixel/menu-continue.svg" width="100%" alt="CONTINUE — BROWSE REPOS (48 worlds)"></a>
-<a href="mailto:akbaralqahri@gmail.com"><img src="assets/pixel/menu-options.svg" width="100%" alt="OPTIONS — CONTACT ME (email)"></a>
+<p align="center">
+  <a href="https://akbaralqahri.github.io/portofolio/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://akbaralqahri.github.io/portofolio/Muhammad_Ali_Akbar_Al-Qahri_Resume.pdf"><b>Résumé</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/akbaralqahri/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:akbaralqahri@gmail.com"><b>Email</b></a>
+</p>
 
-<img src="assets/pixel/hud.svg" width="100%" alt="HUD — HP penuh · ×10K records · XP LV.25 · HOME BASE">
+I turn raw data into decisions, through analysis, models, and dashboards that people actually use. I work as a **Data & AI Engineer at PT Cerebrum Edukanesia Nusantara**, where I started as a Data Analyst, and I studied Data Science at Telkom University.
 
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fakbaralqahri&query=%24.public_repos&style=flat-square&label=REPOS&labelColor=1a100e&color=f6c453" alt="Jumlah repositori">&nbsp;<img src="https://img.shields.io/github/followers/akbaralqahri?style=flat-square&label=ALLIES&labelColor=1a100e&color=ff7a59" alt="Followers">&nbsp;<img src="https://img.shields.io/github/stars/akbaralqahri?style=flat-square&label=STARS&labelColor=1a100e&color=5eead4" alt="Total stars">&nbsp;<img src="https://komarev.com/ghpvc/?username=akbaralqahri&style=flat-square&label=CREDITS&color=f6c453" alt="Pengunjung profil">
+### What I have been building
 
-<img src="assets/pixel/avatar-plate.svg" width="100%" alt="Avatar pixel Muhammad Ali Akbar Al-Qahri — CLASS: DATA INTELLIGENCE · LV.25 · GUILD: PT CEREBRUM · BANDUNG">
+- **Forecasting service.** FastAPI and Prophet on a MySQL warehouse, covering 16 platforms. Moving the aggregation into SQL cut queries from tens of seconds to milliseconds.
+- **QC Agent.** Playwright automation that checks answer keys in the live apps before publishing. 33,500+ questions verified so far.
+- **Question generators.** Eight seed-based generators with built-in validation, plus a Claude API pipeline that drafts answer keys and explanations.
+- **Internal apps.** A task tracker on Cloud Run with GitLab CI, and an office-LAN control panel with scoped access and audit logs.
 
-<img src="assets/pixel/dialog.svg" width="100%" alt="AKBAR: Every module must lead to a clearer decision.">
+### Selected projects
 
-<img src="assets/pixel/quest.svg" width="100%" alt="NOW PLAYING — Main quest: Data Analyst @ PT Cerebrum Edukanesia Nusantara (in progress) · Side quest: research — Best Paper ICoDSA 2025 ✓">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kemiskinan-indonesia-cxpt.vercel.app/"><img src="assets/senja/peta-kemiskinan-indonesia.webp" width="100%" alt="Peta Kemiskinan Indonesia preview"></a>
+      <b>Peta Kemiskinan Indonesia</b><br>
+      Poverty data for 2015–2025, with provincial forecasts and spatial analysis.<br>
+      <sub>Python · Ridge · Moran's I · Next.js</sub><br>
+      <a href="https://kemiskinan-indonesia-cxpt.vercel.app/">Live</a> · <a href="https://github.com/akbaralqahri/Kemiskinan-Indonesia">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://sppg-geo-uwf4.vercel.app/"><img src="assets/senja/sppg-geo.webp" width="100%" alt="SPPG Insight Indonesia preview"></a>
+      <b>SPPG Insight Indonesia</b><br>
+      A national map of SPPG coverage, demand gaps, and data readiness.<br>
+      <sub>JavaScript · Leaflet · Node.js · Supabase</sub><br>
+      <a href="https://sppg-geo-uwf4.vercel.app/">Live</a> · <a href="https://github.com/akbaralqahri/SPPGGeo">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://perguruan-tinggi-indonesia-nu.vercel.app/"><img src="assets/senja/perguruan-tinggi-indonesia.webp" width="100%" alt="Peta Pendidikan Tinggi Indonesia preview"></a>
+      <b>Peta Pendidikan Tinggi Indonesia</b><br>
+      5,433 universities across 38 provinces, behind 34 data quality checks.<br>
+      <sub>JavaScript · Leaflet · Node.js · PDDIKTI</sub><br>
+      <a href="https://perguruan-tinggi-indonesia-nu.vercel.app/">Live</a> · <a href="https://github.com/akbaralqahri/PerguruanTinggiIndonesia">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://foodsecurityforecasting.streamlit.app/"><img src="assets/senja/food-security-forecasting.webp" width="100%" alt="SIPEKAN food security forecasting preview"></a>
+      <b>SIPEKAN · Food Security Forecasting</b><br>
+      Forecasts for 127 districts in Eastern Indonesia, with an R² of 85.1%.<br>
+      <sub>Streamlit · Random Forest · Plotly</sub><br>
+      <a href="https://foodsecurityforecasting.streamlit.app/">Live</a> · <a href="https://github.com/akbaralqahri/food_security_forecasting">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://saham-ipo.vercel.app"><img src="assets/senja/saham-ipo.webp" width="100%" alt="IPO Terminal preview"></a>
+      <b>IPO Terminal · BEI 2026</b><br>
+      Six Indonesian IPOs compared on valuation, funding, and scenarios.<br>
+      <sub>HTML · Financial analytics</sub><br>
+      <a href="https://saham-ipo.vercel.app">Live</a> · <a href="https://github.com/akbaralqahri/SahamIPO">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://cvats-generator.vercel.app"><img src="assets/senja/cvats-generator.webp" width="100%" alt="ATS CV Builder preview"></a>
+      <b>ATS CV Builder</b><br>
+      A private résumé builder with live PDF preview and job matching.<br>
+      <sub>Next.js · TypeScript · Tailwind CSS</sub><br>
+      <a href="https://cvats-generator.vercel.app">Live</a> · <a href="https://github.com/akbaralqahri/CVATSGenerator">Code</a>
+    </td>
+  </tr>
+</table>
 
-<img src="assets/pixel/skilltree.svg" width="100%" alt="Skill tree — DATA CORE bercabang ke Analyst Path (SQL/MySQL, Power BI, 8 dashboards), Scientist Path (sklearn, forecasting, Best Paper), Engineer Path (pipelines, FastAPI/GCP, 10K+ records)">
+All 23 projects are on [my portfolio](https://akbaralqahri.github.io/portofolio/#projects).
 
-<img src="assets/pixel/trophy.svg" width="100%" alt="Trophy room — Best Paper ICoDSA 2025, 8 dashboards shipped, 10K+ records automated, reporting +40% speed">
+### What I work with
 
-<a href="https://github.com/akbaralqahri/food_security_forecasting"><img src="assets/pixel/portal-fsf.svg" width="19%" alt="FSF World — food security forecasting"></a><a href="https://github.com/akbaralqahri/PerguruanTinggiIndonesia"><img src="assets/pixel/portal-campus.svg" width="19%" alt="Campus World — peta 5.433 perguruan tinggi"></a><a href="https://github.com/akbaralqahri/SahamIPO"><img src="assets/pixel/portal-ipo.svg" width="19%" alt="IPO World — terminal riset IPO"></a><a href="https://github.com/akbaralqahri/CVATSGenerator"><img src="assets/pixel/portal-cvats.svg" width="19%" alt="CV-ATS World — ATS CV builder"></a><a href="https://github.com/akbaralqahri/portofolio"><img src="assets/pixel/portal-porto.svg" width="19%" alt="★ Portofolio World — README pixel quest ★"></a>
+| Area | Tools |
+|---|---|
+| **Analysis** | SQL · Power BI · Looker Studio · Tableau · Excel |
+| **Modeling** | Python · pandas · scikit-learn · XGBoost · TensorFlow |
+| **Data engineering** | MySQL · FastAPI · Streamlit · Google Cloud |
+| **Software** | Node.js · Next.js · Docker · GitLab CI · Playwright |
 
-<img src="assets/pixel/savegame.svg" width="100%" alt="SAVE GAME? — pilih slot untuk terhubung">
+### Recognition
 
-<a href="https://www.linkedin.com/in/akbaralqahri/"><img src="assets/pixel/slot-linkedin.svg" width="100%" alt="SLOT 1 · LINKEDIN — CONNECT"></a>
-<a href="mailto:akbaralqahri@gmail.com"><img src="assets/pixel/slot-email.svg" width="100%" alt="SLOT 2 · EMAIL — SEND MESSAGE"></a>
-<a href="https://akbaralqahri.github.io/portofolio/"><img src="assets/pixel/slot-portfolio.svg" width="100%" alt="SLOT 3 · PORTFOLIO LIVE — VISIT WORLD"></a>
-<a href="https://akbaralqahri.github.io/portofolio/Muhammad_Ali_Akbar_Al-Qahri_Resume.pdf"><img src="assets/pixel/slot-resume.svg" width="100%" alt="SLOT 4 · RESUME.PDF — DOWNLOAD"></a>
-
-<img src="assets/pixel/insertcoin.svg" width="100%" alt="INSERT COIN TO COLLABORATE">
-
-<sub>SUNSET SIGNAL · Data Intelligence — Data Analyst · Data Scientist · Data Engineer<br>
-Pixel art digenerate custom untuk README ini · © 2026 Muhammad Ali Akbar Al-Qahri</sub>
-
-</div>
+- **Best Paper Award, ICoDSA 2025**, for stock classification with SVM and XGBoost. [Read it on IEEE Xplore](https://doi.org/10.1109/ICoDSA67155.2025.11157479).
+- **Top 10 finalist**, Call for Paper, 3rd AKSINOMI SULAMPUA 2025, Bank Indonesia South Sulawesi.
